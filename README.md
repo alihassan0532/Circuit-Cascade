@@ -89,7 +89,7 @@ Student ID: `26F-0532`
 
 ## 🎥 Demo
 
-**Demo Video:** [Watch the Project Demo on LinkedIn]([paste-your-LinkedIn-post-link-here](https://lnkd.in/p/dCEHMmWp))
+**Demo Video:** [Watch the Project Demo on LinkedIn]([(https://lnkd.in/p/dCEHMmWp)])
 
 ---
 
