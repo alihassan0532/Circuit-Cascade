@@ -1,4 +1,4 @@
-# ⚡ Circuit Cascade
+# Circuit Cascade: Building a C++ Circuit Puzzle Gamev
 
 **Circuit Cascade** is a C++ console-based puzzle game developed as an academic project. It combines board manipulation, tile rotation, swapping, network detection, cascading mechanics, hints, and a scoring system.
 
